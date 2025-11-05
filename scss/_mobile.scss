@@ -4,27 +4,110 @@
     font-size: 2rem; 
   }
   
-  /* More */
-  #features {
-    padding: 50px 0;
-    h2 {
-      padding-bottom: 20px;
-    }
-    .features-row {
-      flex-wrap: wrap;
-      padding-bottom: 40px;
-      // padding-top: 20px;
-      a {
-        margin-bottom: 20px;
+  h2 {
+    font-size: 2rem;
+  }
+  
+  .large {
+    font-size: 1.1rem;
+  }
+  
+  /* Header */
+  #mainheader {
+    #navbar {
+      .logo {
+        font-size: 24px;
+        height: auto;
       }
-      &-content {
-        padding-right: 0;
-        p {
-          padding-top: 10px;
-          padding-bottom: 20px;
+      
+      ul {
+        float: none;
+        text-align: center;
+        
+        li {
+          float: none;
+          display: inline-block;
+          
+          a {
+            padding: 10px 8px;
+            font-size: 0.9rem;
+          }
         }
-      } //End #features .features-row &-content
-    } //End #features .features-row
-  } //End #features
-
+      }
+    }
+    
+    #showcase {
+      padding-top: 150px;
+    }
+  }
+  
+  /* Votos */
+  #votos {
+    padding: 50px 0;
+    
+    .vote-item {
+      padding: 15px;
+    }
+    
+    .vote-label {
+      .vote-word {
+        font-size: 1.1rem;
+      }
+      
+      .vote-count {
+        font-size: 1.2rem;
+      }
+    }
+  }
+  
+  /* Tu Voto */
+  #tu-voto {
+    padding: 50px 0;
+    
+    .voting-cards {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    
+    .vote-card {
+      padding: 25px;
+      
+      h3 {
+        font-size: 1.5rem;
+      }
+    }
+  }
+  
+  /* Ilustraciones */
+  #ilustraciones {
+    padding: 50px 0;
+    
+    .gallery {
+      grid-template-columns: 1fr;
+      gap: 15px;
+    }
+    
+    .gallery-item {
+      height: 250px;
+    }
+  }
+  
+  /* Propuestas */
+  #propuestas {
+    padding: 50px 0;
+    
+    .propuestas-form {
+      padding: 0 10px;
+    }
+    
+    .propuesta-item {
+      padding: 15px;
+      
+      .propuesta-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+      }
+    }
+  }
 }

@@ -1,67 +1,266 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="css/style.css">
-  <title>Photo I | Welcome</title>
+  <title>Universidad Pública | Tu Voz Cuenta</title>
 </head>
 <body>
 
   <header id="mainheader">
     <nav id="navbar">
       <div class="container">
-        <h1 class="logo">Photo I</h1>
+        <h1 class="logo">Universidad Pública</h1>
         <ul>
           <li><a href="#mainheader">Home</a></li>
-          <li><a href="#features">Features</a></li>
+          <li><a href="#votos">Votos</a></li>
+          <li><a href="#tu-voto">Tu Voto</a></li>
+          <li><a href="#ilustraciones">Ilustraciones</a></li>
+          <li><a href="#propuestas">Propuestas</a></li>
         </ul>
       </div>
     </nav>
     <div id="showcase">
       <div class="container">
-        <h1 class="display-1">The largest community of photo enthusiasts</h1>
-        <a class="btn btn-dark" href="#features">Join Today</a>
+        <h1 class="display-1">Defendamos la Universidad Pública</h1>
+        <p class="large">Tu voz importa. Participa en esta obra interactiva.</p>
+        <a class="btn btn-dark" href="#tu-voto">Votar Ahora</a>
       </div>
     </div>
   </header>
 
-  <section id="features">
+  <!-- Sección: Contador de Votos -->
+  <section id="votos">
     <div class="container">
-      <h2>Snap photos and share like<br> never before</h2>
-      <div class="features-row">
-        <div class="features-row-content">
-          <h4>Sed ut perspiciatis</h4>
-          <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est.</p>
-          <a href="#" class="btn btn-outline">Learn More</a>
+      <h2>Resultados de la Votación</h2>
+      <p class="subtitle">Estas son las palabras más votadas por la comunidad</p>
+      
+      <div class="vote-results">
+        <div class="vote-item">
+          <div class="vote-label">
+            <span class="vote-word">Comunidad</span>
+            <span class="vote-count" id="count-comunidad">0</span>
+          </div>
+          <div class="vote-bar">
+            <div class="vote-progress" id="progress-comunidad" style="width: 0%"></div>
+          </div>
         </div>
-        <div class="features-row-content">
-          <h4>Lorem ipsum dolor</h4>
-          <p>Amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi.</p>
-          <a href="#" class="btn btn-outline">Learn More</a>
+
+        <div class="vote-item">
+          <div class="vote-label">
+            <span class="vote-word">Esfuerzo</span>
+            <span class="vote-count" id="count-esfuerzo">0</span>
+          </div>
+          <div class="vote-bar">
+            <div class="vote-progress" id="progress-esfuerzo" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <div class="vote-item">
+          <div class="vote-label">
+            <span class="vote-word">Acceso</span>
+            <span class="vote-count" id="count-acceso">0</span>
+          </div>
+          <div class="vote-bar">
+            <div class="vote-progress" id="progress-acceso" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <div class="vote-item">
+          <div class="vote-label">
+            <span class="vote-word">Futuro</span>
+            <span class="vote-count" id="count-futuro">0</span>
+          </div>
+          <div class="vote-bar">
+            <div class="vote-progress" id="progress-futuro" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <div class="vote-item">
+          <div class="vote-label">
+            <span class="vote-word">Diversidad</span>
+            <span class="vote-count" id="count-diversidad">0</span>
+          </div>
+          <div class="vote-bar">
+            <div class="vote-progress" id="progress-diversidad" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <div class="vote-item">
+          <div class="vote-label">
+            <span class="vote-word">Igualdad</span>
+            <span class="vote-count" id="count-igualdad">0</span>
+          </div>
+          <div class="vote-bar">
+            <div class="vote-progress" id="progress-igualdad" style="width: 0%"></div>
+          </div>
         </div>
       </div>
-      <div class="features-row">
-        <div class="features-row-content">
-          <h4>Nemo enim ipsam</h4>
-          <p>Consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam.</p>
-          <a href="#" class="btn btn-outline">Learn More</a>
+
+      <div class="total-votes">
+        <p>Total de votos: <span id="total-votes">0</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección: Tu Voto -->
+  <section id="tu-voto">
+    <div class="container">
+      <h2>Tu Voto</h2>
+      <p class="subtitle">Elige la palabra que mejor representa la universidad pública para ti</p>
+      
+      <div class="voting-cards">
+        <div class="vote-card" data-vote="comunidad" data-video="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
+          <div class="card-inner">
+            <div class="card-checkbox"></div>
+            <h3>Comunidad</h3>
+            <p>Un espacio de encuentro y construcción colectiva</p>
+          </div>
         </div>
-        <div class="features-row-content">
-          <h4>Tempor incididunt</h4>
-          <p>Eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora.</p>
-          <a href="#" class="btn btn-outline">Learn More</a>
+
+        <div class="vote-card" data-vote="esfuerzo" data-video="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
+          <div class="card-inner">
+            <div class="card-checkbox"></div>
+            <h3>Esfuerzo</h3>
+            <p>El trabajo y dedicación de estudiantes y docentes</p>
+          </div>
+        </div>
+
+        <div class="vote-card" data-vote="acceso" data-video="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
+          <div class="card-inner">
+            <div class="card-checkbox"></div>
+            <h3>Acceso</h3>
+            <p>Educación gratuita y de calidad para todos</p>
+          </div>
+        </div>
+
+        <div class="vote-card" data-vote="futuro" data-video="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
+          <div class="card-inner">
+            <div class="card-checkbox"></div>
+            <h3>Futuro</h3>
+            <p>Construyendo el mañana desde la educación</p>
+          </div>
+        </div>
+
+        <div class="vote-card" data-vote="diversidad" data-video="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
+          <div class="card-inner">
+            <div class="card-checkbox"></div>
+            <h3>Diversidad</h3>
+            <p>Un espacio plural y multicultural</p>
+          </div>
+        </div>
+
+        <div class="vote-card" data-vote="igualdad" data-video="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
+          <div class="card-inner">
+            <div class="card-checkbox"></div>
+            <h3>Igualdad</h3>
+            <p>Oportunidades para todos sin distinción</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="vote-message" id="vote-message"></div>
+    </div>
+  </section>
+
+  <!-- Sección: Ilustraciones -->
+  <section id="ilustraciones">
+    <div class="container">
+      <h2>Ilustraciones</h2>
+      <p class="subtitle">La vida en la universidad pública</p>
+      
+      <div class="gallery">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=600&h=400&fit=crop" alt="Estudiantes en clase">
+          <div class="gallery-overlay">
+            <h4>En las aulas</h4>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=600&h=400&fit=crop" alt="Marcha estudiantil">
+          <div class="gallery-overlay">
+            <h4>Defendiendo nuestros derechos</h4>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=600&h=400&fit=crop" alt="Biblioteca universitaria">
+          <div class="gallery-overlay">
+            <h4>Espacios de estudio</h4>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=600&h=400&fit=crop" alt="Graduación">
+          <div class="gallery-overlay">
+            <h4>Logros compartidos</h4>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&h=400&fit=crop" alt="Trabajo en equipo">
+          <div class="gallery-overlay">
+            <h4>Colaboración</h4>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?w=600&h=400&fit=crop" alt="Campus universitario">
+          <div class="gallery-overlay">
+            <h4>Nuestro campus</h4>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="mainfooter">
+  <!-- Sección: Propuestas -->
+  <section id="propuestas">
     <div class="container">
-      <a href="https://twitter.com/irimaya?ref_src=twsrc%5Etfw" class="twitter-follow-button" data-show-count="false">Follow @irimaya</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+      <h2>Propuestas</h2>
+      <p class="subtitle">Comparte tus ideas para nuevas obras interactivas</p>
+      
+      <form id="propuestas-form" class="propuestas-form">
+        <div class="form-group">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="propuesta">Tu Propuesta</label>
+          <textarea id="propuesta" name="propuesta" rows="6" required placeholder="Cuéntanos tu idea para defender la universidad pública..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-dark">Enviar Propuesta</button>
+      </form>
+
+      <div class="form-message" id="form-message"></div>
+
+      <div class="propuestas-list">
+        <h3>Propuestas Recientes</h3>
+        <div id="propuestas-container">
+          <!-- Las propuestas se cargarán aquí dinámicamente -->
+        </div>
+      </div>
     </div>
   </section>
+
+  <footer id="mainfooter">
+    <div class="container">
+      <p>&copy; 2025 Universidad Pública | Obra Interactiva</p>
+      <p>Defendamos la educación pública, gratuita y de calidad</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
   
 </body>
 </html>
